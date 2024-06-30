@@ -1,0 +1,26 @@
+{
+  "name": "mrz-parser-js",
+  "version": "0.1.0",
+  "description": "Parse and validate the machine readable zone of passports and ID cards (TD1, TD2, TD3) with ICAO 9303 check digits.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mrz": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mrz",
+    "passport",
+    "id-verification",
+    "icao-9303",
+    "kyc",
+    "document-verification",
+    "ocr"
+  ],
+  "license": "MIT"
+}
